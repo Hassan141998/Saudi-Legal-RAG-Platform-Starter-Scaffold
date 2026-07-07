@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <pattern id="starWeave" x="0" y="0" width="120" height="120" patternUnits="userSpaceOnUse">
+      <g stroke="#B08D4F" stroke-width="1" fill="none" opacity="0.35">
+        <!-- 8-point star built from two overlapping squares, classic khatam construction -->
+        <rect x="30" y="30" width="60" height="60" transform="rotate(0 60 60)" />
+        <rect x="30" y="30" width="60" height="60" transform="rotate(45 60 60)" />
+        <!-- corner quarter-stars so the tile reads continuously -->
+        <rect x="-30" y="-30" width="60" height="60" transform="rotate(0 0 0)" />
+        <rect x="-30" y="-30" width="60" height="60" transform="rotate(45 0 0)" />
+        <rect x="90" y="-30" width="60" height="60" transform="rotate(0 120 0)" />
+        <rect x="90" y="-30" width="60" height="60" transform="rotate(45 120 0)" />
+        <rect x="-30" y="90" width="60" height="60" transform="rotate(0 0 120)" />
+        <rect x="-30" y="90" width="60" height="60" transform="rotate(45 0 120)" />
+        <rect x="90" y="90" width="60" height="60" transform="rotate(0 120 120)" />
+        <rect x="90" y="90" width="60" height="60" transform="rotate(45 120 120)" />
+      </g>
+    </pattern>
+  </defs>
+  <rect width="240" height="240" fill="url(#starWeave)" />
+</svg>

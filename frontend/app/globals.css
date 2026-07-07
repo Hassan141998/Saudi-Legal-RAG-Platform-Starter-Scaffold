@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Logical properties keep spacing correct in RTL without duplicating rules */
+.chat-bubble {
+  padding-inline-start: 1rem;
+  padding-inline-end: 1rem;
+  border-start-start-radius: 1rem;
+  border-start-end-radius: 1rem;
+}
+
+html, body {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #0F4C3A;
+  color: #F6F2EA;
+}
